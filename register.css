@@ -1,0 +1,88 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    font-family: sans-serif;
+}
+
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.AuthSection{
+    width: 100%;
+text-align: center;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.registerform{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+}
+
+
+.formHeading{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formHeading h1{
+   font-weight: 600;
+   font-size: 1.5rem;
+}
+
+.inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 15px;
+    text-align: start;
+}
+
+.inputs input{
+    padding: 10px 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(151, 151, 151, 0.568);
+}
+
+#Register_Btn{
+    background-color: #28a745;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 6px;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+.LoginSection p{
+    font-size: 14px;
+}
+
+#navigation{
+   color: #0559b4;
+   margin-left: 4px;
+}
+
+.RegisterSection{
+    display: none;
+}
+
+.deshboardSection{
+    display: none;
+}

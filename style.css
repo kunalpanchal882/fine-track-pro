@@ -1,0 +1,87 @@
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    html,body{
+        width: 100%;
+        height: 100%;
+        font-family: sans-serif;
+    }
+
+    .main{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+    }
+
+    .slideBar{
+        width: 260px;
+        padding: 24px;
+    }
+
+    .logo{
+        /* width: 200px; */
+        color: black;
+        display: flex;
+        align-items: center;
+        /* justify-content: center; */
+        gap: 15px;
+        width: 100%;
+    margin-bottom: 40px;
+
+    }
+
+    .logo h2{
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .logo p{
+        font-size: 14px;
+        font-weight:400;
+        opacity: 0.6;
+    }
+
+    .logo i{
+        transform: scale(1.5);
+    }
+
+    .menu{
+        flex: 1;
+        background-color: red;
+    }
+
+    .menu a{
+        padding: 12px 16px;
+        text-decoration: none; 
+        width: 100%;
+    border-radius: 8px;
+    background-color: #dbeafe;
+    color: #1e40af;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: start;
+    cursor: pointer;
+    margin-bottom: 10px;
+    }
+
+
+
+    .add_btn{
+        padding: 10px 20px;
+        width: 100%;
+        background-color: black;
+        color: white;
+    border-radius: 8px;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    }
+
+
